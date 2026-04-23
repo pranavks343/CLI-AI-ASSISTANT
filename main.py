@@ -52,4 +52,4 @@ while True:
     print(f"Assistant: {reply}")
     print(f"Tokens Used:{response.usage.total_tokens}")
     if response.usage.total_tokens>102400:
-        print("warning :approaching token limit!")
+        print("warning :80% of the token limit reached")
