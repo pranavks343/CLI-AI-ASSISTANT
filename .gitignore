@@ -1,0 +1,8 @@
+.env
+.ENV
+
+.venv/
+__pycache__/
+*.pyc
+
+history.txt
